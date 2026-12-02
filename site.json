@@ -1,0 +1,9 @@
+{
+  "_comment": "Site-wide facts. app_store_url stays empty until the app is live: then the hero shows a Download link instead of 'Coming soon'.",
+  "base_url": "https://wavecoreapp.github.io/dictoria/",
+  "base_path": "/dictoria/",
+  "support_email": "wavecoresupport@gmail.com",
+  "copyright_holder": "Valerii Lubenets",
+  "copyright_year": 2026,
+  "app_store_url": ""
+}

@@ -1,0 +1,113 @@
+        <section class="hero container" aria-labelledby="hero-title">
+            <div class="hero-text">
+                <picture class="hero-icon">
+                    <source srcset="{{ v:root }}assets/img/icon-light.webp" type="image/webp">
+                    <img class="icon-light" src="{{ v:root }}assets/img/icon-light.png" width="112" height="112" alt="{{ a:home.hero.icon_alt }}">
+                </picture>
+                <picture class="hero-icon hero-icon-dark">
+                    <source srcset="{{ v:root }}assets/img/icon-dark.webp" type="image/webp">
+                    <img src="{{ v:root }}assets/img/icon-dark.png" width="112" height="112" alt="{{ a:home.hero.icon_alt }}" loading="lazy">
+                </picture>
+                <h1 id="hero-title">Dictoria</h1>
+                <p class="tagline">{{ t:common.tagline }}</p>
+                <p class="lede">{{ t:home.hero.subtitle }}</p>
+                <div class="hero-actions">
+                    {{ v:download }}
+                    <a class="button glass" href="#features">{{ t:home.hero.see_features }}</a>
+                </div>
+                <p class="hero-note">{{ t:home.hero.note }}</p>
+            </div>
+            <div class="hero-visual">
+                {{ v:hero_back }}
+                {{ v:hero_front }}
+            </div>
+        </section>
+
+        <section class="section container" id="features" aria-labelledby="features-title">
+            <header class="section-head reveal">
+                <p class="eyebrow">{{ t:home.features.eyebrow }}</p>
+                <h2 id="features-title">{{ t:home.features.title }}</h2>
+                <p class="section-lede">{{ t:home.features.lede }}</p>
+            </header>
+            <div class="cards">
+                {{ card:home.features.one_search:stack }}
+                {{ card:home.features.own:files }}
+                {{ card:home.features.free:download }}
+                {{ card:home.features.offline:offline }}
+                {{ card:home.features.search:search }}
+                {{ card:home.features.tap:tap }}
+                {{ card:home.features.audio:audio }}
+                {{ card:home.features.bookmarks:bookmark }}
+                {{ card:home.features.widget:widget }}
+                {{ card:home.features.dark:moon }}
+                {{ card:home.features.devices:devices }}
+                {{ card:home.features.languages:language }}
+            </div>
+            <div class="formats reveal" role="group" aria-label="{{ a:home.formats.label }}">
+                <span class="formats-title">{{ t:home.formats.title }}</span>
+                <ul>
+                    <li>StarDict</li>
+                    <li>DSL</li>
+                    <li>LSD</li>
+                    <li>LSA</li>
+                    <li>Hunspell</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section gallery-section" id="screenshots" aria-labelledby="gallery-title">
+            <div class="container">
+                <header class="section-head reveal">
+                    <p class="eyebrow">{{ t:home.gallery.eyebrow }}</p>
+                    <h2 id="gallery-title">{{ t:home.gallery.title }}</h2>
+                </header>
+            </div>
+            <div class="gallery" data-gallery>
+                <ul class="gallery-track" tabindex="0" aria-label="{{ a:home.gallery.iphone_label }}">
+                    {{ v:gallery_iphone }}
+                </ul>
+                <div class="gallery-controls">
+                    <button class="glass icon-button" type="button" data-dir="-1" aria-label="{{ a:home.gallery.previous }}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m14.5 6-6 6 6 6"/></svg></button>
+                    <button class="glass icon-button" type="button" data-dir="1" aria-label="{{ a:home.gallery.next }}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9.5 6 6 6-6 6"/></svg></button>
+                </div>
+            </div>
+            <div class="container">
+                <header class="section-head section-head-small reveal">
+                    <h3>{{ t:home.gallery.ipad_title }}</h3>
+                    <p class="section-lede">{{ t:home.gallery.ipad_lede }}</p>
+                </header>
+            </div>
+            <div class="gallery gallery-ipad" data-gallery>
+                <ul class="gallery-track" tabindex="0" aria-label="{{ a:home.gallery.ipad_label }}">
+                    {{ v:gallery_ipad }}
+                </ul>
+                <div class="gallery-controls">
+                    <button class="glass icon-button" type="button" data-dir="-1" aria-label="{{ a:home.gallery.previous }}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m14.5 6-6 6 6 6"/></svg></button>
+                    <button class="glass icon-button" type="button" data-dir="1" aria-label="{{ a:home.gallery.next }}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9.5 6 6 6-6 6"/></svg></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container privacy-band" aria-labelledby="private-title">
+            <div class="band glass-card reveal">
+                <span class="band-icon" aria-hidden="true">{{ v:icon_lock }}</span>
+                <div>
+                    <h2 id="private-title">{{ t:home.private.title }}</h2>
+                    <p>{{ t:home.private.text }}</p>
+                    <p><a class="text-link" href="{{ v:privacy }}">{{ t:home.private.link }}</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container narrow" aria-labelledby="faq-title">
+            <header class="section-head reveal">
+                <p class="eyebrow">{{ t:home.faq.eyebrow }}</p>
+                <h2 id="faq-title">{{ t:home.faq.title }}</h2>
+            </header>
+            <div class="faq-list">
+                {{ faq:home.faq.formats }}
+                {{ faq:home.faq.offline }}
+                {{ faq:home.faq.free }}
+            </div>
+            <p class="more"><a class="button glass" href="{{ v:support }}">{{ t:home.faq.more }}</a></p>
+        </section>

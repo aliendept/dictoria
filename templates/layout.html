@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="{{ v:lang }}" dir="{{ v:dir }}" data-page="{{ v:page_id }}">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' '{{ v:theme_script_hash }}'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
+    <script>{{ v:theme_script }}</script>
+    <title>{{ a:{{ v:page_id }}.meta.title }}</title>
+    <meta name="description" content="{{ a:{{ v:page_id }}.meta.description }}">
+    {{ v:head_links }}
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#F4EFE7">
+    <link rel="preload" href="{{ v:root }}assets/fonts/cormorant-garamond-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ v:root }}assets/css/site.css">
+    <link rel="icon" href="{{ v:root }}favicon.ico" sizes="any">
+    <link rel="icon" href="{{ v:root }}assets/img/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="{{ v:root }}apple-touch-icon.png">
+    <link rel="manifest" href="{{ v:root }}site.webmanifest">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Dictoria">
+    <meta property="og:title" content="{{ a:{{ v:page_id }}.meta.title }}">
+    <meta property="og:description" content="{{ a:{{ v:page_id }}.meta.description }}">
+    <meta property="og:url" content="{{ v:og_url }}">
+    <meta property="og:locale" content="{{ v:og_locale }}">
+    <meta property="og:image" content="{{ v:og_image }}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="{{ a:common.og_image_alt }}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ a:{{ v:page_id }}.meta.title }}">
+    <meta name="twitter:description" content="{{ a:{{ v:page_id }}.meta.description }}">
+    <meta name="twitter:image" content="{{ v:og_image }}">
+    <meta name="twitter:image:alt" content="{{ a:common.og_image_alt }}">
+    <script src="{{ v:root }}assets/js/site.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">{{ t:nav.skip }}</a>
+    <div class="backdrop" aria-hidden="true"></div>
+    <header class="site-header">
+        <div class="header-bar glass">
+            <a class="brand" href="{{ v:home }}"{{ v:nav_home_current }}>
+                <img src="{{ v:root }}assets/img/mark.png" width="32" height="32" alt="">
+                <span class="brand-name">Dictoria</span>
+            </a>
+            <nav class="main-nav" aria-label="{{ a:nav.main_label }}">
+                <a href="{{ v:home }}#features">{{ t:nav.features }}</a>
+                <a href="{{ v:support }}"{{ v:nav_support_current }}>{{ t:nav.support }}</a>
+                <a href="{{ v:privacy }}"{{ v:nav_privacy_current }}>{{ t:nav.privacy }}</a>
+            </nav>
+            <div class="header-controls">
+                {{ v:lang_switcher }}
+                <button class="theme-toggle glass icon-button" type="button" aria-label="{{ a:nav.theme_to_dark }}" data-label-dark="{{ a:nav.theme_to_dark }}" data-label-light="{{ a:nav.theme_to_light }}">
+                    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main id="main" tabindex="-1">
+{{ v:content }}
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <img src="{{ v:root }}assets/img/mark.png" width="32" height="32" alt="">
+                <div>
+                    <p class="footer-name">Dictoria</p>
+                    <p class="footer-tagline">{{ t:common.tagline }}</p>
+                </div>
+            </div>
+            <nav class="footer-nav" aria-label="{{ a:nav.footer_label }}">
+                <a href="{{ v:home }}">{{ t:nav.home }}</a>
+                <a href="{{ v:support }}">{{ t:nav.support }}</a>
+                <a href="{{ v:privacy }}">{{ t:nav.privacy }}</a>
+                <a href="mailto:{{ v:email }}">{{ t:footer.contact }}</a>
+            </nav>
+            <div class="footer-legal">
+                <p>{{ t:footer.copyright }}</p>
+                <p>{{ t:footer.trademarks }}</p>
+                <p>{{ t:footer.no_tracking }}</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
