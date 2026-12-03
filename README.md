@@ -2,7 +2,7 @@
 
 The website of Dictoria, an offline dictionary app for iPhone and iPad: landing page, Support and Privacy Policy.
 
-Live at https://wavecoreapp.github.io/dictoria/ (GitHub Pages from `main`, repository root).
+Live at https://aliendept.github.io/dictoria/ (GitHub Pages from `main`, repository root).
 
 ## How it is built
 
